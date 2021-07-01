@@ -3,6 +3,6 @@
 * [Technical Documentation][techdocs]
 * [User Manual][usermanual]
 
-[home]: /thomasnet-scraper/wiki
-[techdocs]: /thomasnet-scraper/wiki/Technical-documentation
-[usermanual]: /thomasnet-scraper/wiki/User-manual
+[home]: https://github.com/KayvanShah1/thomasnet-scraper/wiki
+[techdocs]: https://github.com/KayvanShah1/thomasnet-scraper/wiki/Technical-documentation
+[usermanual]: https://github.com/KayvanShah1/thomasnet-scraper/wiki/User-manual
