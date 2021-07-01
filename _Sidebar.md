@@ -1,8 +1,8 @@
 # Table of contents
 * [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [Technical Documentation][techdocs]
+* [User Manual][usermanual]
 
-[home]: https://github.com/thomasnet-scraper/wiki/Home
-[techdocs]: https://github.com/thomasnet-scraper/wiki/Technical-documentation
-[usermanual]: https://github.com/thomasnet-scraper/wiki/User-manual
+[home]: https://github.com/KayvanShah1/thomasnet-scraper/wiki
+[techdocs]: https://github.com/KayvanShah1/thomasnet-scraper/wiki/Technical-documentation
+[usermanual]: https://github.com/KayvanShah1/thomasnet-scraper/wiki/User-manual
