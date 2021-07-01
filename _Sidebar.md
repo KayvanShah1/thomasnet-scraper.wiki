@@ -3,6 +3,6 @@
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-Documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[home]: https://github.com/thomasnet-scraper/wiki/Home
+[techdocs]: https://github.com/thomasnet-scraper/wiki/Technical-documentation
+[usermanual]: https://github.com/thomasnet-scraper/wiki/User-manual
